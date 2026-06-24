@@ -1,0 +1,528 @@
+{
+  "meta": {
+    "date_start": "2021-06-24",
+    "date_end": "2026-06-22",
+    "n_obs_multi": 1216,
+    "tickers": [
+      "AGGG.L",
+      "EIMI.L",
+      "IUSV",
+      "VWCE.DE",
+      "WSML.L"
+    ]
+  },
+  "per_asset": {
+    "AGGG.L": {
+      "ticker": "AGGG.L",
+      "n_obs": 1216,
+      "daily_mean": -3.518828608439727e-05,
+      "daily_std": 0.005814436133029388,
+      "annual_mean": -0.008867448093268112,
+      "annual_vol": 0.09230131213238299,
+      "skewness": -0.08087064945304617,
+      "kurtosis": 5.249202076925415,
+      "jb_stat": 257.64355835128305,
+      "jb_pvalue": 1.1308686248925207e-56,
+      "var_95_hist": 0.009357032932896733,
+      "var_99_hist": 0.015665070442404637,
+      "var_95_param": 0.009599084648175483,
+      "var_99_param": 0.013561589422903562,
+      "var_95_mc": 0.009591150811283358,
+      "var_99_mc": 0.01360987170875102,
+      "cvar_95": 0.013362278380403582,
+      "cvar_99": 0.019658563723760535,
+      "var_95_hist_eur": 93.57032932896733,
+      "var_99_hist_eur": 156.65070442404638,
+      "var_95_param_eur": 95.99084648175483,
+      "var_99_param_eur": 135.6158942290356,
+      "var_95_mc_eur": 95.91150811283357,
+      "var_99_mc_eur": 136.0987170875102,
+      "cvar_95_eur": 133.6227838040358,
+      "cvar_99_eur": 196.58563723760534,
+      "kupiec": [
+        {
+          "method": "Historical",
+          "confidence": "95%",
+          "breach_count": 61,
+          "breach_rate": 0.05016447368421053,
+          "expected_rate": 0.05,
+          "expected_count": 61,
+          "lr_statistic": 0.0006918025825370933,
+          "p_value": 0.9790163478182412,
+          "verdict": "Not rejected"
+        },
+        {
+          "method": "Historical",
+          "confidence": "99%",
+          "breach_count": 13,
+          "breach_rate": 0.01069078947368421,
+          "expected_rate": 0.01,
+          "expected_count": 12,
+          "lr_statistic": 0.057320764787078815,
+          "p_value": 0.8107818202427541,
+          "verdict": "Not rejected"
+        },
+        {
+          "method": "Parametric",
+          "confidence": "95%",
+          "breach_count": 56,
+          "breach_rate": 0.046052631578947366,
+          "expected_rate": 0.05,
+          "expected_count": 61,
+          "lr_statistic": 0.40925002894789486,
+          "p_value": 0.522350406651359,
+          "verdict": "Not rejected"
+        },
+        {
+          "method": "Parametric",
+          "confidence": "99%",
+          "breach_count": 20,
+          "breach_rate": 0.01644736842105263,
+          "expected_rate": 0.01,
+          "expected_count": 12,
+          "lr_statistic": 4.274385029053832,
+          "p_value": 0.038690962150929376,
+          "verdict": "REJECTED"
+        }
+      ]
+    },
+    "EIMI.L": {
+      "ticker": "EIMI.L",
+      "n_obs": 1216,
+      "daily_mean": 0.00037006842402643704,
+      "daily_std": 0.012420283902208673,
+      "annual_mean": 0.09325724285466214,
+      "annual_vol": 0.19716589450837815,
+      "skewness": -0.05797883811152962,
+      "kurtosis": 5.225853128839451,
+      "jb_stat": 251.7053289145309,
+      "jb_pvalue": 2.2023294859207682e-55,
+      "var_95_hist": 0.0188513899067336,
+      "var_99_hist": 0.03269375295913382,
+      "var_95_param": 0.02005948060028849,
+      "var_99_param": 0.02852383262686039,
+      "var_95_mc": 0.02004253304004714,
+      "var_99_mc": 0.028626968973008645,
+      "cvar_95": 0.027491113380931423,
+      "cvar_99": 0.042264304857087175,
+      "var_95_hist_eur": 188.513899067336,
+      "var_99_hist_eur": 326.9375295913382,
+      "var_95_param_eur": 200.5948060028849,
+      "var_99_param_eur": 285.2383262686039,
+      "var_95_mc_eur": 200.4253304004714,
+      "var_99_mc_eur": 286.26968973008644,
+      "cvar_95_eur": 274.9111338093142,
+      "cvar_99_eur": 422.64304857087177,
+      "kupiec": [
+        {
+          "method": "Historical",
+          "confidence": "95%",
+          "breach_count": 61,
+          "breach_rate": 0.05016447368421053,
+          "expected_rate": 0.05,
+          "expected_count": 61,
+          "lr_statistic": 0.0006918025825370933,
+          "p_value": 0.9790163478182412,
+          "verdict": "Not rejected"
+        },
+        {
+          "method": "Historical",
+          "confidence": "99%",
+          "breach_count": 13,
+          "breach_rate": 0.01069078947368421,
+          "expected_rate": 0.01,
+          "expected_count": 12,
+          "lr_statistic": 0.057320764787078815,
+          "p_value": 0.8107818202427541,
+          "verdict": "Not rejected"
+        },
+        {
+          "method": "Parametric",
+          "confidence": "95%",
+          "breach_count": 50,
+          "breach_rate": 0.04111842105263158,
+          "expected_rate": 0.05,
+          "expected_count": 61,
+          "lr_statistic": 2.143977981617013,
+          "p_value": 0.14313032415775662,
+          "verdict": "Not rejected"
+        },
+        {
+          "method": "Parametric",
+          "confidence": "99%",
+          "breach_count": 18,
+          "breach_rate": 0.014802631578947368,
+          "expected_rate": 0.01,
+          "expected_count": 12,
+          "lr_statistic": 2.4682923275631765,
+          "p_value": 0.11616407043129051,
+          "verdict": "Not rejected"
+        }
+      ]
+    },
+    "IUSV": {
+      "ticker": "IUSV",
+      "n_obs": 1216,
+      "daily_mean": 0.000466927705701634,
+      "daily_std": 0.010353278181410828,
+      "annual_mean": 0.11766578183681177,
+      "annual_vol": 0.1643531959337047,
+      "skewness": -0.21950079528749555,
+      "kurtosis": 7.459024542367195,
+      "jb_stat": 1017.1648614753241,
+      "jb_pvalue": 1.3349246042258888e-221,
+      "var_95_hist": 0.015245797453148727,
+      "var_99_hist": 0.024998036198924187,
+      "var_95_param": 0.016562699461829516,
+      "var_99_param": 0.023618398980976868,
+      "var_95_mc": 0.016548572344683363,
+      "var_99_mc": 0.023704371193101367,
+      "cvar_95": 0.023377727966891634,
+      "cvar_99": 0.035849146978991504,
+      "var_95_hist_eur": 152.45797453148728,
+      "var_99_hist_eur": 249.98036198924189,
+      "var_95_param_eur": 165.62699461829516,
+      "var_99_param_eur": 236.1839898097687,
+      "var_95_mc_eur": 165.48572344683362,
+      "var_99_mc_eur": 237.04371193101366,
+      "cvar_95_eur": 233.77727966891635,
+      "cvar_99_eur": 358.491469789915,
+      "kupiec": [
+        {
+          "method": "Historical",
+          "confidence": "95%",
+          "breach_count": 61,
+          "breach_rate": 0.05016447368421053,
+          "expected_rate": 0.05,
+          "expected_count": 61,
+          "lr_statistic": 0.0006918025825370933,
+          "p_value": 0.9790163478182412,
+          "verdict": "Not rejected"
+        },
+        {
+          "method": "Historical",
+          "confidence": "99%",
+          "breach_count": 13,
+          "breach_rate": 0.01069078947368421,
+          "expected_rate": 0.01,
+          "expected_count": 12,
+          "lr_statistic": 0.057320764787078815,
+          "p_value": 0.8107818202427541,
+          "verdict": "Not rejected"
+        },
+        {
+          "method": "Parametric",
+          "confidence": "95%",
+          "breach_count": 56,
+          "breach_rate": 0.046052631578947366,
+          "expected_rate": 0.05,
+          "expected_count": 61,
+          "lr_statistic": 0.40925002894789486,
+          "p_value": 0.522350406651359,
+          "verdict": "Not rejected"
+        },
+        {
+          "method": "Parametric",
+          "confidence": "99%",
+          "breach_count": 20,
+          "breach_rate": 0.01644736842105263,
+          "expected_rate": 0.01,
+          "expected_count": 12,
+          "lr_statistic": 4.274385029053832,
+          "p_value": 0.038690962150929376,
+          "verdict": "REJECTED"
+        }
+      ]
+    },
+    "VWCE.DE": {
+      "ticker": "VWCE.DE",
+      "n_obs": 1216,
+      "daily_mean": 0.00046796078276781266,
+      "daily_std": 0.008895118676080754,
+      "annual_mean": 0.11792611725748879,
+      "annual_vol": 0.1412056313958947,
+      "skewness": -0.6218924386297747,
+      "kurtosis": 6.775301900255272,
+      "jb_stat": 800.5285331211779,
+      "jb_pvalue": 1.470407569279468e-174,
+      "var_95_hist": 0.01404264571499106,
+      "var_99_hist": 0.02736213511627193,
+      "var_95_param": 0.0141632074337474,
+      "var_99_param": 0.020225179638673627,
+      "var_95_mc": 0.01415106998497378,
+      "var_99_mc": 0.020299043492835844,
+      "cvar_95": 0.021938728692783148,
+      "cvar_99": 0.03584186086992211,
+      "var_95_hist_eur": 140.42645714991062,
+      "var_99_hist_eur": 273.6213511627193,
+      "var_95_param_eur": 141.632074337474,
+      "var_99_param_eur": 202.25179638673626,
+      "var_95_mc_eur": 141.5106998497378,
+      "var_99_mc_eur": 202.99043492835844,
+      "cvar_95_eur": 219.38728692783147,
+      "cvar_99_eur": 358.4186086992211,
+      "kupiec": [
+        {
+          "method": "Historical",
+          "confidence": "95%",
+          "breach_count": 61,
+          "breach_rate": 0.05016447368421053,
+          "expected_rate": 0.05,
+          "expected_count": 61,
+          "lr_statistic": 0.0006918025825370933,
+          "p_value": 0.9790163478182412,
+          "verdict": "Not rejected"
+        },
+        {
+          "method": "Historical",
+          "confidence": "99%",
+          "breach_count": 13,
+          "breach_rate": 0.01069078947368421,
+          "expected_rate": 0.01,
+          "expected_count": 12,
+          "lr_statistic": 0.057320764787078815,
+          "p_value": 0.8107818202427541,
+          "verdict": "Not rejected"
+        },
+        {
+          "method": "Parametric",
+          "confidence": "95%",
+          "breach_count": 60,
+          "breach_rate": 0.049342105263157895,
+          "expected_rate": 0.05,
+          "expected_count": 61,
+          "lr_statistic": 0.011126678773166532,
+          "p_value": 0.9159925005268841,
+          "verdict": "Not rejected"
+        },
+        {
+          "method": "Parametric",
+          "confidence": "99%",
+          "breach_count": 27,
+          "breach_rate": 0.022203947368421052,
+          "expected_rate": 0.01,
+          "expected_count": 12,
+          "lr_statistic": 13.578681734391239,
+          "p_value": 0.00022876884021172383,
+          "verdict": "REJECTED"
+        }
+      ]
+    },
+    "WSML.L": {
+      "ticker": "WSML.L",
+      "n_obs": 1216,
+      "daily_mean": 0.0003237624039935623,
+      "daily_std": 0.012239508996649821,
+      "annual_mean": 0.0815881258063777,
+      "annual_vol": 0.1942961818480387,
+      "skewness": -0.18740045202112085,
+      "kurtosis": 4.894534566151497,
+      "jb_stat": 188.97333829402868,
+      "jb_pvalue": 9.224885322975654e-42,
+      "var_95_hist": 0.019608986587150507,
+      "var_99_hist": 0.03151084774473848,
+      "var_95_param": 0.01980843836125108,
+      "var_99_param": 0.028149593329666493,
+      "var_95_mc": 0.019791737469574328,
+      "var_99_mc": 0.028251228545616642,
+      "cvar_95": 0.02744669622036697,
+      "cvar_99": 0.04036093713812598,
+      "var_95_hist_eur": 196.08986587150508,
+      "var_99_hist_eur": 315.1084774473848,
+      "var_95_param_eur": 198.08438361251078,
+      "var_99_param_eur": 281.49593329666493,
+      "var_95_mc_eur": 197.91737469574326,
+      "var_99_mc_eur": 282.5122854561664,
+      "cvar_95_eur": 274.4669622036697,
+      "cvar_99_eur": 403.60937138125985,
+      "kupiec": [
+        {
+          "method": "Historical",
+          "confidence": "95%",
+          "breach_count": 61,
+          "breach_rate": 0.05016447368421053,
+          "expected_rate": 0.05,
+          "expected_count": 61,
+          "lr_statistic": 0.0006918025825370933,
+          "p_value": 0.9790163478182412,
+          "verdict": "Not rejected"
+        },
+        {
+          "method": "Historical",
+          "confidence": "99%",
+          "breach_count": 13,
+          "breach_rate": 0.01069078947368421,
+          "expected_rate": 0.01,
+          "expected_count": 12,
+          "lr_statistic": 0.057320764787078815,
+          "p_value": 0.8107818202427541,
+          "verdict": "Not rejected"
+        },
+        {
+          "method": "Parametric",
+          "confidence": "95%",
+          "breach_count": 59,
+          "breach_rate": 0.04851973684210526,
+          "expected_rate": 0.05,
+          "expected_count": 61,
+          "lr_statistic": 0.05662653570021803,
+          "p_value": 0.8119095531982963,
+          "verdict": "Not rejected"
+        },
+        {
+          "method": "Parametric",
+          "confidence": "99%",
+          "breach_count": 23,
+          "breach_rate": 0.018914473684210526,
+          "expected_rate": 0.01,
+          "expected_count": 12,
+          "lr_statistic": 7.735650896770267,
+          "p_value": 0.005414104348564597,
+          "verdict": "REJECTED"
+        }
+      ]
+    }
+  },
+  "multi_asset": {
+    "correlation_matrix": {
+      "AGGG.L": {
+        "AGGG.L": 1.0,
+        "EIMI.L": 0.44338954427962146,
+        "IUSV": 0.41377467525375944,
+        "VWCE.DE": 0.053309509117554464,
+        "WSML.L": 0.44482598709539173
+      },
+      "EIMI.L": {
+        "AGGG.L": 0.44338954427962146,
+        "EIMI.L": 1.0,
+        "IUSV": 0.4678565332131019,
+        "VWCE.DE": 0.6369753782473201,
+        "WSML.L": 0.766165468933829
+      },
+      "IUSV": {
+        "AGGG.L": 0.41377467525375944,
+        "EIMI.L": 0.4678565332131019,
+        "IUSV": 1.0,
+        "VWCE.DE": 0.4273960617645244,
+        "WSML.L": 0.5999906211771522
+      },
+      "VWCE.DE": {
+        "AGGG.L": 0.053309509117554464,
+        "EIMI.L": 0.6369753782473201,
+        "IUSV": 0.4273960617645244,
+        "VWCE.DE": 1.0,
+        "WSML.L": 0.7662615625747844
+      },
+      "WSML.L": {
+        "AGGG.L": 0.44482598709539173,
+        "EIMI.L": 0.766165468933829,
+        "IUSV": 0.5999906211771522,
+        "VWCE.DE": 0.7662615625747844,
+        "WSML.L": 1.0
+      }
+    },
+    "covariance_matrix": {
+      "AGGG.L": {
+        "AGGG.L": 3.380763166059268e-05,
+        "EIMI.L": 3.202022244920398e-05,
+        "IUSV": 2.4908571045922973e-05,
+        "VWCE.DE": 2.7571716492655758e-06,
+        "WSML.L": 3.1656399719835685e-05
+      },
+      "EIMI.L": {
+        "AGGG.L": 3.202022244920398e-05,
+        "EIMI.L": 0.00015426345221146383,
+        "IUSV": 6.016192924819755e-05,
+        "VWCE.DE": 7.037297564582832e-05,
+        "WSML.L": 0.00011647107753211186
+      },
+      "IUSV": {
+        "AGGG.L": 2.4908571045922973e-05,
+        "EIMI.L": 6.016192924819755e-05,
+        "IUSV": 0.00010719019630921295,
+        "VWCE.DE": 3.93604265170015e-05,
+        "WSML.L": 7.603017511131757e-05
+      },
+      "VWCE.DE": {
+        "AGGG.L": 2.7571716492655758e-06,
+        "EIMI.L": 7.037297564582832e-05,
+        "IUSV": 3.93604265170015e-05,
+        "VWCE.DE": 7.912313626156066e-05,
+        "WSML.L": 8.342434076819168e-05
+      },
+      "WSML.L": {
+        "AGGG.L": 3.1656399719835685e-05,
+        "EIMI.L": 0.00011647107753211186,
+        "IUSV": 7.603017511131757e-05,
+        "VWCE.DE": 8.342434076819168e-05,
+        "WSML.L": 0.00014980558047907193
+      }
+    },
+    "weights": {
+      "AGGG.L": 0.2,
+      "EIMI.L": 0.2,
+      "IUSV": 0.2,
+      "VWCE.DE": 0.2,
+      "WSML.L": 0.2
+    },
+    "portfolio_variance": 6.394066305182623e-05,
+    "portfolio_vol_daily": 0.007996290580752193,
+    "portfolio_vol_annual": 0.1269371777260713,
+    "naive_weighted_vol": 0.1578644068725461,
+    "diversification_benefit": 0.030927229146474805
+  },
+  "beta_regression": {
+    "AGGG.L": {
+      "beta": 0.03484659202778659,
+      "alpha": -5.149512456651184e-05,
+      "r_squared": 0.002841903762354714
+    },
+    "EIMI.L": {
+      "beta": 0.889410847077565,
+      "alpha": -4.614097217416332e-05,
+      "r_squared": 0.40573763249331585
+    },
+    "IUSV": {
+      "beta": 0.4974578660138806,
+      "alpha": 0.00023413693332776904,
+      "r_squared": 0.1826673936118246
+    },
+    "WSML.L": {
+      "beta": 1.0543608950536583,
+      "alpha": -0.00016963714577551895,
+      "r_squared": 0.5871567822795504
+    }
+  },
+  "risk_decomposition": {
+    "AGGG.L": {
+      "weight_pct": 20.0,
+      "risk_contribution": 0.0006260402633494508,
+      "risk_contribution_pct": 7.829133484173115,
+      "rc_minus_weight": -12.170866515826885
+    },
+    "EIMI.L": {
+      "weight_pct": 20.0,
+      "risk_contribution": 0.002167453284550582,
+      "risk_contribution_pct": 27.10573437348365,
+      "rc_minus_weight": 7.105734373483649
+    },
+    "IUSV": {
+      "weight_pct": 20.0,
+      "risk_contribution": 0.0015389700768113537,
+      "risk_contribution_pct": 19.246049918643482,
+      "rc_minus_weight": -0.7539500813565176
+    },
+    "VWCE.DE": {
+      "weight_pct": 20.0,
+      "risk_contribution": 0.0013758281946576062,
+      "risk_contribution_pct": 17.205830388022054,
+      "rc_minus_weight": -2.7941696119779458
+    },
+    "WSML.L": {
+      "weight_pct": 20.0,
+      "risk_contribution": 0.002287998761383198,
+      "risk_contribution_pct": 28.613251835677676,
+      "rc_minus_weight": 8.613251835677676
+    }
+  }
+}
